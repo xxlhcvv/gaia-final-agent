@@ -1,0 +1,6 @@
+.env
+answers.json
+answers_retry.json
+files/
+.venv/
+__pycache__/
